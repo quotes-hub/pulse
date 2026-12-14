@@ -5,7 +5,7 @@ An offline music player for Android. It plays the songs already on your phone, w
 ## Download
 
 Get the latest version here:
-https://github.com/giftkapokola/pulse/releases/latest/download/PulseMusic.apk
+https://github.com/quotes-hub/pulse/releases/latest/download/PulseMusic.apk
 
 After downloading, open the file to install it. If Android asks, allow installs from your browser or file manager.
 
